@@ -1,0 +1,30 @@
+☕ Coffee Shop Sales Analysis Dashboard (SQL & Power BI)
+📌 Project Overview
+
+This project focuses on analyzing a dataset of ~149,000+ coffee shop transactions to uncover key sales insights and customer behavior patterns. The objective was to build a dynamic Power BI dashboard, powered by SQL-based data transformation, that allows stakeholders to interactively explore business performance and trends.
+
+🛠 Tools & Technologies
+
+SQL (MySQL): Data cleaning, transformation, and KPI calculations
+
+Power BI: Dashboard design, visualization, and interactivity
+
+Excel: Data preprocessing and validation
+
+🔑 Key Features
+
+Designed an interactive Power BI dashboard to track KPIs such as total sales, orders, and quantity sold.
+
+Wrote and optimized 20+ SQL queries to handle large-scale data (149K+ rows) and generate insights on sales trends, store performance, and customer preferences.
+
+Developed a dynamic dashboard with drill-throughs, slicers, and time-based comparisons, enabling users to explore data from multiple perspectives.
+
+🚀 Outcomes
+
+The project demonstrates how SQL and Power BI can be combined to derive actionable insights from large datasets. The dashboard helps stakeholders:
+
+Monitor overall sales performance across stores, products, and time periods.
+
+Identify top-performing categories and peak demand patterns.
+
+Make data-driven decisions for inventory planning, marketing strategies, and business growth.
